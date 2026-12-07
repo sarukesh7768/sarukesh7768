@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Sarukesh</title>
+  <desc id="desc">VLSI, digital design, and hardware–software projects</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101827"/>
+      <stop offset="1" stop-color="#172d44"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="228" rx="18" fill="url(#background)" stroke="#34516b"/>
+  <rect x="2" y="2" width="996" height="226" rx="17" fill="url(#grid)"/>
+  <rect x="58" y="61" width="43" height="4" rx="2" fill="#65e3cf"/>
+  <text x="55" y="127" fill="#f2f7ff" font-family="system-ui, sans-serif" font-size="60" font-weight="700">Sarukesh</text>
+  <text x="58" y="167" fill="#b8ccdf" font-family="system-ui, sans-serif" font-size="23">VLSI · Digital design · Hardware–software projects</text>
+  <g fill="none" stroke="#65e3cf" stroke-width="2" stroke-linejoin="round">
+    <path opacity=".35" d="M788 86h-48l-24-24h-32m104 80h-48l-24 24h-32m191-80h30l24-24h22m-76 80h30l24 24h22"/>
+    <path opacity=".55" d="M810 72V54m21 18V54m21 18V54m-42 102v18m21-18v18m21-18v18m-64-68h-18m18 16h-18m105-16h18m-18 16h18"/>
+    <rect x="788" y="72" width="87" height="84" rx="11"/>
+    <rect x="811" y="94" width="41" height="40" rx="5" opacity=".65"/>
+  </g>
+  <g fill="#65e3cf"><circle cx="684" cy="62" r="4"/><circle cx="684" cy="166" r="4"/><circle cx="951" cy="62" r="4"/><circle cx="951" cy="166" r="4"/></g>
+</svg>
